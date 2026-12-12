@@ -19,6 +19,8 @@
 
 ### Registro de aprendizajes
 
+- **2026-12-12 — Huella sin Amazon intermitente no sirve:** la caída de vendedores sola dio 1 acierto en 18 señales en el universo; con Amazon en stock 20-80% dio 3 de 4 en casos. **Por qué importa:** el radar exige ambas condiciones (`execution/precision_huella.py`).
+- **2026-12-12 — Sitios de LEGO bloquean fetch:** LEGO.com y BrickEconomy dan 403; Brickset responde, y una búsqueda web trae las fechas de retiro de Brick Fanatics. **Por qué importa:** para retiros usar Brickset + WebSearch, no pedirle al usuario.
 - **2026-12-12 — Keepa da historial de vendedores:** `get_price_history` devuelve la serie COUNT_NEW (vendedores nuevos en el tiempo). **Por qué importa:** el backtest del radar de juguetes no necesita esperar meses de historial propio.
 - **2026-12-12 — Sin clave de API de Keepa:** no hay clave en `.env`, y la API de Keepa la pasa como parámetro `key` en la URL, así que el proxy de credenciales (que inyecta headers) no sirve. **Por qué importa:** por ahora los datos se piden vía MCP y se extraen del transcript con `execution/extraer_historiales_transcript.py`.
 - **2026-12-12 — Picos falsos en historiales de precio:** los picos de lanzamiento (primeros 90 días) y de Navidad (15 nov a 15 ene) imitan escasez. **Por qué importa:** toda detección de "salto" debe excluirlos y exigir 60 días sostenidos (ver `execution/backtest_huella.py`).

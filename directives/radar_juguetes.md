@@ -145,6 +145,12 @@ Con 20 a 30 casos de cada lado se pueden calibrar los umbrales de la sección 5.
 - Amazon con stock 27% a 80% del tiempo 3 a 6 meses antes en 4 casos. En otros 2, Amazon ya se había ido y vendían terceros a lista.
 - Deadpool (B0CTRZMLZQ) no es caso de compra: nunca hubo ventana barata en Amazon después del lanzamiento.
 
+**[v3] Precisión de la huella (`execution/precision_huella.py`, 12 dic 2026):** universo sin sesgo de 12 ASINs (2023-24, ≥300 reseñas) más los 8 casos.
+- La caída de vendedores sola no sirve: en el universo dio 18 señales y solo 1 terminó en salto (Infinity Gauntlet 76191).
+- Con Amazon intermitente (stock 20% a 80% en 90 días): 3 de 4 señales en los casos ganadores terminaron en salto, y 0 señales en el universo. La muestra es chica, pero Amazon intermitente es lo que separa. **Regla: sin Amazon intermitente no hay señal.**
+- Los LEGO del universo casi nunca los vende Amazon. Suben despacio después del retiro (Megalodon 42134: $27 a $74 en 2,5 años) y no dan "salto". Para LEGO se usa otra regla: fecha de retiro + precio de compra ≤ 60% del RRP.
+- Las señales se evalúan del 15 de enero al 30 de abril. En Navidad se ignoran.
+
 **[v3] Capa B cualitativa (a construir):** puntaje leído del título y descripción: escaneo facial o likeness de actor, primera versión de ese personaje o traje, personaje ancla, simbionte o variante popular, accesorios únicos. Más un calendario de catalizadores (estrenos de película, serie o videojuego a 3-12 meses).
 
 ### Bitácora de compras
